@@ -16,7 +16,8 @@ A fully front-end, retro-styled mini-game about one painfully awkward face-to-fa
 - **Branches:** Choices quietly accumulate toward different endings. Do not label the player as taking a “rude” or “nice” route; outcomes emerge from the pattern of choices.
 - **Stranger:** Starts fake-sweet, gradually realizes their own rudeness, then responds by becoming more passive-aggressive.
 - **Character identity:** Keep the player and stranger anonymous; identify speakers by dialogue-box position rather than displaying names.
-- **Judgment topic:** The stranger judges the protagonist’s outfit/style with a petty, harmless opening. Keep spoken remarks socially believable; save the escalating absurdity mainly for background gags and endings.
+- **Player outfit:** Give the protagonist a slightly weird but relatable outfit so the stranger’s judgment feels specific while players can still project themselves into the scene. The protagonist wears an oversized everyday hoodie and regular sneakers, with one boldly patterned scarf tied like a necktie. Keep the stick figure monochrome; the scarf pattern can be a restrained pastel accent. Playful, not identity-coded.
+- **Judgment topic:** The stranger makes a petty, harmless comment about the scarf. Keep spoken remarks socially believable; save escalating absurdity mainly for background gags and endings.
 - **Visuals and palette:** Expressive hand-drawn black-and-white stick figures with exaggerated, readable faces, against a chunky pixel-art dialogue box and retro UI. Keep the scene and UI mostly black-and-white with restrained pastel accents; choose exact pastel hues during implementation.
 - **Animation:** A tiny storybook cutscene feel: subtle motion, expressive reactions, clear gestures, and well-timed beats.
 - **Dialogue presentation:** Typewriter effect. Tapping/clicking during typing reveals the full line; a second tap/click continues. Once revealed, lines wait for the player, with no auto-advance timer.
@@ -63,13 +64,13 @@ These are tonal pitches, not final scripted endings. Keep endings surreal, visua
 
 **Cold open:** A quiet pastel street. The player walks by. A stranger steps into frame with a bright, practiced smile. No names; position and figure animation identify the speaker.
 
-**Stranger, opening:** “That’s such a confident outfit. I’d never wear it, but I love that you do.”
+**Stranger, opening:** “That scarf is so… expressive. I wish I could pull off something with that much going on.”
 
 ### Choice 1 of 4
 
 - “I like it, so it’s working for me.” *(quiet boundary)*
 - “Thanks. I think. Was that the compliment?” *(deflect)*
-- “Oh, I spent ages picking this jacket because…” *(over-explain)*
+- “Oh, I spent ages finding this scarf because…” *(over-explain)*
 
 The stranger’s smile tightens a fraction, then resets.
 
@@ -79,7 +80,7 @@ The stranger’s smile tightens a fraction, then resets.
 
 - “Compliments usually don’t need a footnote.” *(boundary)*
 - “Oh, no worries. I know what you meant.” *(smooth it over)*
-- “It’s actually from this little shop, and I almost didn’t buy it because…” *(over-explain)*
+- “It’s actually from this little shop, and I almost didn’t buy the scarf because…” *(over-explain)*
 
 The stranger glances at the player, then at the sidewalk, realizing the comment sounded worse out loud.
 
@@ -97,7 +98,7 @@ The stranger grows more defensive while trying to preserve the smile.
 
 ### Choice 4 of 4
 
-- “You can. Just without grading what they’re wearing.” *(direct boundary)*
+- “You can. Just don’t grade the scarf.” *(direct boundary)*
 - “Okay. I should get going. Take care.” *(exit)*
 - “Would you like to be chair of the outfit committee?” *(playful deflection)*
 
